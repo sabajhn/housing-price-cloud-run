@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local files
+.env
+*.log
+
+# Model artifacts generated during build/training
+model.pkl
+metrics.json
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
