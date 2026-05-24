@@ -181,46 +181,6 @@ http://localhost:8080/docs
 cd demo
 streamlit run app.py
 ```
-
-Make sure the demo app is using the correct API URL.
-
----
-
-## GitHub Setup
-
-Initialize Git:
-
-```bash
-git init
-git status
-```
-
-Add all files:
-
-```bash
-git add .
-git status
-```
-
-Commit the project:
-
-```bash
-git commit -m "Deploy housing price prediction API and Streamlit demo"
-```
-
-If Git asks for your name and email, run:
-
-```bash
-git config --global user.name "Saba Jahantighi"
-git config --global user.email "sabajahantighi@gmail.com"
-```
-
-Then commit again:
-
-```bash
-git commit -m "Deploy housing price prediction API and Streamlit demo"
-```
-
 ---
 
 ## Project Goal
