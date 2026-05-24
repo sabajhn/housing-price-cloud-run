@@ -2,7 +2,7 @@
 
 This project deploys a machine learning model for predicting California median house values using a FastAPI backend and a Streamlit demo frontend.
 
-The final application is deployed on Google Cloud Run and can be accessed publicly.
+The final application is deployed on Google Cloud Run and can be accessed publicly. 
 
 ---
 
